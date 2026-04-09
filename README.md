@@ -113,7 +113,7 @@ A aplicação pode ser acessada através do link:
 
 ## 📎 Repositório
 
-👉 (adicione aqui o link do seu GitHub)
+👉 https://github.com/GabrielVieira-a/WikiPaises-atividade
 
 ---
 

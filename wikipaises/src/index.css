@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #111;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+input, select, button {
+  border: none;
+  outline: none;
+  border-radius: 8px;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px 12px;
+  background-color: #111;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #333;
+}

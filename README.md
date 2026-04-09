@@ -107,7 +107,7 @@ http://localhost:5173
 
 A aplicação pode ser acessada através do link:
 
-👉 (adicione aqui o link do Vercel/Netlify)
+👉 https://wiki-paises-atividade-o9i3.vercel.app/
 
 ---
 
